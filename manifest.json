@@ -1,0 +1,18 @@
+{
+  "name": "Rexroth Documentation - English Please!",
+  "description": "Automatically filters for English when on the Rexroth documentation site",
+  "version": "1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_icon": "RexrothBars.png"
+  },
+    "content_scripts": [
+    {
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "matches": [
+        "https://docs.automation.boschrexroth.com/*"
+      ]
+    }
+  ]
+}
