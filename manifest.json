@@ -4,14 +4,19 @@
   "version": "1.0",
   "manifest_version": 3,
   "action": {
-    "default_icon": "RexrothBars.png"
+    "default_icon": "RexrothBars.png",
+    "default_popup": "popup.html"
   },
-    "content_scripts": [
+  "permissions" : [
+    "storage"
+  ],
+  "content_scripts": [
     {
       "js": ["content.js"],
-      "run_at": "document_idle",
+      "run_at": "document_end",
       "matches": [
-        "https://docs.automation.boschrexroth.com/*"
+        "https://docs.automation.boschrexroth.com/*",
+        "http://localhost:35080/*"
       ]
     }
   ]
